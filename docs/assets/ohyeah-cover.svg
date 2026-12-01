@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" role="img" aria-labelledby="title desc">
+  <title id="title">ohyeah</title>
+  <desc id="desc">深蓝色封面，右侧的三张索引卡记录原始请求、调查结论与后续纠错。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#54617c" opacity=".5"/>
+    </pattern>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#151b33"/><stop offset="1" stop-color="#2b3651"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="232" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="232" rx="16" fill="url(#grid)"/>
+  <g font-family="Helvetica Neue,Arial,sans-serif">
+    <text x="47" y="135" font-size="101" font-weight="700" letter-spacing="-6" fill="#faf6e9">ohyeah<tspan fill="#bff58b">.</tspan></text>
+    <text x="53" y="178" font-family="monospace" font-size="16" letter-spacing="3" fill="#cfd8e7">LOCAL WORK MEMORY</text>
+  </g>
+  <g font-family="monospace" font-size="16" letter-spacing="1">
+    <g transform="translate(620 31) rotate(-5)">
+      <rect width="260" height="93" rx="8" fill="#65719b"/><text x="22" y="31" fill="white">request</text>
+    </g>
+    <g transform="translate(641 73) rotate(-2)">
+      <rect width="260" height="91" rx="8" fill="#b7bee5"/><text x="22" y="31" fill="#20263e">conclusion</text>
+    </g>
+    <g transform="translate(664 119) rotate(2)">
+      <rect width="260" height="86" rx="8" fill="#c1ef9f"/><text x="22" y="32" fill="#20302a">correction</text>
+      <path d="M23 52h139m-139 12h94" stroke="#68805e" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
